@@ -28,7 +28,7 @@ const pillars = [
 const ways = [
   {
     icon: HeartHandshake,
-    title: 'Heal Through Relationship',
+    title: 'Grow Through Relationship',
     text: 'Go beyond understanding attachment patterns through repeated, supported relational experiences that help build new ways of connecting.',
   },
   {

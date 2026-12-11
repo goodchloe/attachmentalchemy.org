@@ -3,7 +3,7 @@ import React from 'react';
 const forYouIf = [
   'You’re a coach, therapist, or practitioner who wants to help people become more securely attached while also deepening your own secure attachment.',
   'You’ve done a ton of trainings and something still isn’t quite clicking for you relationally.',
-  'You want to explore your own attachment patterns in a skilled, loving community and deepen your capacity to support healing through relationship.',
+  'You want to explore your own attachment patterns in a skilled, loving community and deepen your capacity to support growth through relationship.',
   'You work with people who long for closeness but keep returning to painful relationship patterns.',
   'You want to better understand anxious and avoidant attachment and learn how to support people in moving through these patterns.',
   'You’re looking for embodied, practical tools to help people build regulation, trust, and relational capacity.',

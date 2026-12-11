@@ -4,8 +4,8 @@ const discoveries = [
   'Recognize attachment patterns and support people in building secure attachment from the inside out.',
   'Work with the nervous system to create new experiences of safety and connection.',
   'Bring your own regulated, embodied presence to your work with clarity, attunement, and care.',
-  'Navigate complex relational dynamics and support the healing of attachment wounds.',
-  'Explore, heal, and integrate your own attachment patterns so you can hold space for others with greater awareness and confidence.',
+  'Navigate complex relational dynamics and support others as their attachment patterns shift.',
+  'Explore and integrate your own attachment patterns so you can hold space for others with greater awareness and confidence.',
 ];
 
 // A numbered list with large terracotta numerals and hairline dividers,

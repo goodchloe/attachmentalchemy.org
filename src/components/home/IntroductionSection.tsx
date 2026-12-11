@@ -31,7 +31,7 @@ const modalities = [
   { icon: Waves, name: 'Somatic Experiencing' },
   { icon: Baby, name: 'Ideal Parent Figure Protocol' },
   { icon: Stick, name: 'Adult Attachment Repair Model' },
-  { icon: Ear, name: 'Peer Counseling' },
+  { icon: Ear, name: 'Peer Practice' },
 ];
 
 const IntroductionSection: React.FC = () => {
@@ -44,15 +44,15 @@ const IntroductionSection: React.FC = () => {
 
           {/* Opening */}
           <p className="font-serif text-2xl md:text-4xl leading-snug md:leading-snug mt-10 max-w-4xl mx-auto">
-            A five-month immersive training for therapists, coaches, healers, and facilitators ready to develop powerful relational healing skills while transforming their own attachment patterns.
+            A five-month immersive training for therapists, coaches, healers, and facilitators ready to develop powerful relational skills while transforming their own attachment patterns.
           </p>
           <p className="text-lg md:text-2xl leading-relaxed mt-6 max-w-3xl mx-auto">
-            Through embodied practice, peer-to-peer healing, and skilled community, learn to bring greater security, depth, and presence to your relationships and your work.
+            Through embodied practice, peer-to-peer support, and skilled community, learn to bring greater security, depth, and presence to your relationships and your work.
           </p>
 
           {/* Modalities */}
           <p className="font-serif italic text-xl md:text-2xl mt-16 md:mt-20 mb-8 max-w-3xl mx-auto" style={{ color: TERRACOTTA }}>
-            Attachment Alchemy combines the best practices from the cutting edge modalities that heal attachment wounding
+            Attachment Alchemy combines the best practices from the cutting edge modalities for transforming attachment patterns
           </p>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
             {modalities.map(({ icon: Icon, name }) => (
@@ -65,7 +65,7 @@ const IntroductionSection: React.FC = () => {
             ))}
           </div>
           <p className="text-lg md:text-2xl leading-relaxed mt-8 max-w-3xl mx-auto">
-            …to rewire your nervous system, repair core attachment wounds, and reclaim your innate capacity for deep love, safety, and aliveness—within yourself and in relationship.
+            …to rewire your nervous system, shift core attachment patterns, and reclaim your innate capacity for deep love, safety, and aliveness—within yourself and in relationship.
           </p>
 
           {/* Value */}

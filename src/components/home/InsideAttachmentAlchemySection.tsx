@@ -78,7 +78,7 @@ const offerings: { icon: IconComponent; title: string; lines: string[] }[] = [
   },
   {
     icon: MessagesSquare,
-    title: 'Peer Counseling Practice Partners',
+    title: 'Peer Practice Partners',
     lines: ['Weekly practice with peers to deepen secure attachment and work through blocks together'],
   },
   {

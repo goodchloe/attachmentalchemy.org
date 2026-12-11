@@ -15,6 +15,9 @@ const Footer: React.FC = () => {
           <a href="https://chloegood.com" className="hover:text-primary transition-colors underline">Chloe Good</a>
           {' '}and Spencer Jacobson.
         </p>
+        <p className="text-xs leading-relaxed max-w-3xl mx-auto mb-4">
+          Attachment Alchemy is an educational and experiential training, not therapy or mental health treatment. It does not diagnose or treat any medical or psychological condition and is not a substitute for care from a licensed professional. If you are in crisis, call or text 988 (US).
+        </p>
         <div className="space-x-4">
           <Link to="/privacy-policy" className="text-sm hover:text-primary transition-colors">Privacy Policy</Link>
           <Link to="/terms-of-service" className="text-sm hover:text-primary transition-colors">Terms of Service</Link>

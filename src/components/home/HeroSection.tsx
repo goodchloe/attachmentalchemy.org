@@ -16,7 +16,7 @@ const HeroSection: React.FC = () => {
           </h2>
 
           <p className="font-serif italic text-2xl md:text-3xl mb-6 leading-snug" style={{ color: '#B5643D' }}>
-            Deepen your capacity to heal, connect, and guide others.
+            Deepen your capacity to connect, be present, and guide others.
           </p>
 
           
